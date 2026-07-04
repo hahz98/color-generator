@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مولد الدرجات اللونية</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1> مولد الدرجات اللونية</h1>
+
+        <div class="controls">
+
+            <input
+                type="text"
+                id="baseColor"
+                placeholder="#3498DB"
+                maxlength="7">
+
+            <select id="colorCount">
+
+                <option value="3">
+                    3 ألوان
+                </option>
+
+                <option value="6" selected>
+                    6 ألوان
+                </option>
+
+                <option value="9">
+                    9 ألوان
+                </option>
+
+            </select>
+
+            <button onclick="generatePalette()">
+                توليد الألوان
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <div id="colors"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
